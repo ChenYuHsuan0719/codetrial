@@ -665,6 +665,7 @@ fn static_problem_bank_and_judges_cover_each_problem() {
             "later occurrence",
         ),
         ("text-justification", "uneven spaces go left"),
+        ("text-justification", "two spare spaces over four gaps"),
         ("valid-palindrome", "digits count"),
         ("valid-palindrome", "last lowercase ASCII letter and digit"),
         ("valid-palindrome", "mixed-case ASCII endpoint palindrome"),

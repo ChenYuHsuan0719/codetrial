@@ -2819,6 +2819,24 @@
         "expected": [
           "a"
         ]
+      },
+      {
+        "label": "two spare spaces over four gaps",
+        "input": [
+          [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "fg"
+          ],
+          11
+        ],
+        "expected": [
+          "a  b  c d e",
+          "fg         "
+        ]
       }
     ],
     "paramNames": [
